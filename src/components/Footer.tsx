@@ -1,5 +1,6 @@
 import React from "react";
 import { Phone, MessageCircle, Globe, Heart } from "lucide-react";
+import imageRodapeOnze from "../assets/logoOnzeBranca-removebg-preview.png";
 
 const Footer = () => {
   return (
@@ -12,7 +13,7 @@ const Footer = () => {
             <div className="flex items-center space-x-2 mb-6">
               <img
                 className="w-[8rem] h-[3rem]"
-                src="../../public/logoOnzeBranca-removebg-preview.png"
+                src={imageRodapeOnze}
                 alt="Logo Onzenet"
               />
             </div>
@@ -125,7 +126,7 @@ const Footer = () => {
               </span>
               <span className="text-[#F63D4B] font-semibold">
                 {" "}
-               / Paulo Roberto
+                / Paulo Roberto
               </span>
             </div>
             <div className="flex space-x-6 text-sm text-gray-400">

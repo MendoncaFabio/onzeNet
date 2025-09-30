@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Menu, X, Phone, MessageCircle } from "lucide-react";
+import imageLogoHeader from "../assets/logo-OnzeneT1.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -22,7 +23,7 @@ const Header = () => {
               <div className="flex flex-col">
                 <img
                   className="w-[8rem] h-[3rem]"
-                  src="../../public/logo-OnzeneT1.png"
+                  src={imageLogoHeader}
                   alt="Logo Onzenet"
                 />
               </div>
